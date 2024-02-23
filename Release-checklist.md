@@ -11,3 +11,6 @@ After commit check created webpage:
 
 # Main
 Merge development into main
+- https://easyreflectometry.org/
+- Confirm it possible to download `Windows` app
+- Confirm it possible to download `macOS` app
