@@ -1,8 +1,8 @@
 # Development
 
-Update `release` section in `home.yaml`
+Update `release.yaml`
 - Set the new version number
-- Set the Releaes data
+- Set the release data
 
 After commit check created webpage:
 - https://easyscience.github.io/EasyReflectometryWww/
